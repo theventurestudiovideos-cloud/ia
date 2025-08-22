@@ -1,0 +1,1850 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CFO Externo para Startups - Impulsa tu startup</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0a0e1a;
+            color: #ffffff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section - Optimizado para todos los dispositivos */
+        .hero-section {
+            background: linear-gradient(135deg, #0a0e1a 0%, #1a2436 25%, #0f1829 50%, #1a2436 75%, #0a0e1a 100%);
+            padding: 80px 0 60px;
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at center top, rgba(59, 130, 246, 0.15) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 0.9fr;
+            gap: 60px;
+            align-items: center;
+            width: 100%;
+            position: relative;
+            z-index: 2;
+            margin-top: 40px;
+        }
+
+        .hero-left {
+            color: #ffffff;
+        }
+
+        .tag {
+            color: #ffffff;
+            background-color: #3b82f6;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            margin-bottom: 20px;
+            display: inline-block;
+            text-transform: uppercase;
+            padding: 8px 16px;
+            border-radius: 6px;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            line-height: 1.1;
+            color: #ffffff;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            color: #a8b2d1;
+            margin-bottom: 35px;
+            line-height: 1.7;
+            font-weight: 400;
+        }
+
+        /* Botones optimizados para todos los dispositivos */
+        .cta-buttons {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 50px;
+            flex-wrap: nowrap;
+            align-items: center;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            color: #ffffff;
+            padding: 14px 24px;
+            border: none;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Poppins', sans-serif;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+            text-align: center;
+            white-space: nowrap;
+            flex: 1;
+            min-width: 0;
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #ffffff;
+            padding: 14px 24px;
+            border: 2px solid #374151;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            white-space: nowrap;
+            flex: 1;
+            min-width: 0;
+        }
+
+        .btn-secondary:hover {
+            border-color: #3b82f6;
+            background: rgba(59, 130, 246, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .stats {
+            display: flex;
+            gap: 40px;
+            flex-wrap: nowrap;
+            justify-content: flex-start;
+        }
+
+        .stat {
+            text-align: center;
+            min-width: 100px;
+            flex: 1;
+        }
+
+        .stat-number {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #3b82f6;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: #ffffff;
+            font-weight: 500;
+            line-height: 1.3;
+        }
+
+        .hero-right {
+            position: relative;
+            display: flex;
+            justify-content: flex-end;
+            align-items: flex-start;
+            padding-top: 20px;
+        }
+
+        .hero-image-container {
+            width: 100%;
+            max-width: 420px;
+            position: relative;
+            padding: 3px;
+            background: linear-gradient(135deg, #3b82f6, #2563eb, #60a5fa);
+            border-radius: 20px;
+            animation: borderGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes borderGlow {
+            0%, 100% {
+                opacity: 0.8;
+                box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+            }
+            50% {
+                opacity: 1;
+                box-shadow: 0 0 40px rgba(59, 130, 246, 0.5);
+            }
+        }
+
+        .hero-image {
+            width: 100%;
+            height: auto;
+            border-radius: 17px;
+            display: block;
+            background: #0a0e1a;
+        }
+
+        .counter {
+            display: inline-block;
+        }
+
+        /* Section Styles */
+        .section {
+            background-color: #0a0e1a;
+            padding: 80px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-tag {
+            color: #3b82f6;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            display: block;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .section-description {
+            color: #a8b2d1;
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            font-weight: 400;
+        }
+
+        /* Trust Section */
+        .startup-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+
+        .startup-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 25px 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .startup-card:hover {
+            transform: translateY(-5px);
+            border-color: #3b82f6;
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.2);
+        }
+
+        .startup-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 18px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .startup-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .startup-sector {
+            color: #a8b2d1;
+            font-size: 0.85rem;
+            font-weight: 400;
+        }
+
+        .trust-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .trust-stat {
+            text-align: center;
+        }
+
+        .trust-stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #3b82f6;
+            display: block;
+        }
+
+        .trust-stat-label {
+            font-size: 1rem;
+            margin-bottom: 5px;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .trust-stat-desc {
+            color: #a8b2d1;
+            font-size: 0.85rem;
+            font-weight: 400;
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .service-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 18px;
+            padding: 35px 25px;
+            text-align: left;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: #3b82f6;
+            box-shadow: 0 15px 40px rgba(59, 130, 246, 0.2);
+        }
+
+        .service-icon {
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .service-card p {
+            color: #a8b2d1;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .service-features {
+            list-style: none;
+        }
+
+        .service-features li {
+            padding: 4px 0;
+            color: #d1d5db;
+            position: relative;
+            padding-left: 18px;
+            font-size: 0.85rem;
+            font-weight: 400;
+        }
+
+        .service-features li::before {
+            content: "•";
+            color: #3b82f6;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Methodology Section */
+        .methodology-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .methodology-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 18px;
+            padding: 35px 25px;
+            text-align: left;
+            transition: all 0.3s ease;
+        }
+
+        .methodology-card:hover {
+            transform: translateY(-3px);
+            border-color: #3b82f6;
+        }
+
+        .methodology-number {
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            color: #ffffff;
+            width: 45px;
+            height: 45px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 18px;
+        }
+
+        .methodology-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .methodology-card p {
+            color: #a8b2d1;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .methodology-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px;
+        }
+
+        .methodology-features li {
+            list-style: none;
+            color: #d1d5db;
+            position: relative;
+            padding-left: 18px;
+            font-size: 0.85rem;
+            font-weight: 400;
+        }
+
+        .methodology-features li::before {
+            content: "•";
+            color: #3b82f6;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Results Section */
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .result-card {
+            text-align: center;
+        }
+
+        .result-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #3b82f6;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .result-label {
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #ffffff;
+        }
+
+        .result-desc {
+            color: #a8b2d1;
+            font-size: 0.85rem;
+            font-weight: 400;
+        }
+
+        .testimonials-title {
+            font-size: 1.6rem;
+            margin-bottom: 35px;
+            color: #ffffff;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .testimonial {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 18px;
+            padding: 25px;
+            text-align: left;
+            transition: all 0.3s ease;
+        }
+
+        .testimonial:hover {
+            transform: translateY(-3px);
+            border-color: #3b82f6;
+        }
+
+        .testimonial-text {
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 18px;
+            font-style: italic;
+            color: #d1d5db;
+            font-weight: 400;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: #ffffff;
+        }
+
+        .testimonial-company {
+            color: #a8b2d1;
+            font-size: 0.85rem;
+            font-weight: 400;
+        }
+
+        /* Webinar Section */
+        .webinar-section {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+            padding: 60px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .webinar-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .webinar-title {
+            font-size: 1.9rem;
+            margin-bottom: 25px;
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .webinar-subtitle {
+            color: #a8b2d1;
+            font-size: 1rem;
+            margin-bottom: 35px;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            background: #000;
+            border-radius: 15px;
+            margin-bottom: 35px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: 15px;
+        }
+
+        .webinar-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .webinar-feature {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 25px;
+            transition: all 0.3s ease;
+        }
+
+        .webinar-feature:hover {
+            transform: translateY(-3px);
+            border-color: #3b82f6;
+            background: rgba(59, 130, 246, 0.05);
+        }
+
+        .webinar-feature-icon {
+            font-size: 1.8rem;
+            margin-bottom: 12px;
+        }
+
+        .webinar-feature h3 {
+            font-size: 1.1rem;
+            color: #ffffff;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .webinar-feature p {
+            color: #a8b2d1;
+            font-size: 0.9rem;
+            font-weight: 400;
+        }
+
+        /* FAQ Section */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .faq-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: #3b82f6;
+        }
+
+        .faq-question {
+            padding: 20px 25px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1rem;
+            background: transparent;
+            border: none;
+            color: #ffffff;
+            text-align: left;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .faq-question::after {
+            content: "+";
+            font-size: 1.3rem;
+            color: #3b82f6;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-question.active::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            padding: 0 25px 20px;
+            color: #a8b2d1;
+            line-height: 1.6;
+            display: none;
+            font-weight: 400;
+        }
+
+        .faq-answer.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* CTA Section */
+        .cta-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 25px;
+            padding: 50px 35px;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(255, 255, 255, 0.02) 100%);
+            pointer-events: none;
+        }
+
+        .cta-card h2 {
+            font-size: 1.9rem;
+            margin-bottom: 18px;
+            color: #ffffff;
+            font-weight: 700;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-card p {
+            color: #a8b2d1;
+            font-size: 1rem;
+            margin-bottom: 35px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 400;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-buttons-bottom {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-bottom: 25px;
+            flex-wrap: nowrap;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-features {
+            color: #a8b2d1;
+            font-size: 0.85rem;
+            font-weight: 400;
+            position: relative;
+            z-index: 2;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .integral-highlight {
+            color: #3b82f6;
+        }
+
+        .probada-highlight {
+            color: #3b82f6;
+        }
+
+        /* RESPONSIVE BREAKPOINTS OPTIMIZADOS */
+        
+        /* Large Desktop (1200px+) */
+        @media (min-width: 1200px) {
+            .container {
+                padding: 0 40px;
+            }
+            
+            .hero-title {
+                font-size: 3.5rem;
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+        }
+
+        /* Medium Desktop (992px - 1199px) */
+        @media (max-width: 1199px) and (min-width: 992px) {
+            .hero-title {
+                font-size: 2.8rem;
+            }
+            
+            .hero-content {
+                gap: 50px;
+            }
+            
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Small Desktop / Large Tablet (768px - 991px) */
+        @media (max-width: 991px) and (min-width: 768px) {
+            .container {
+                padding: 0 25px;
+            }
+            
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+            
+            .hero-right {
+                order: -1;
+                justify-content: center;
+            }
+            
+            .hero-image-container {
+                max-width: 350px;
+            }
+            
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .startup-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .methodology-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .results-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .stats {
+                gap: 30px;
+                justify-content: center;
+            }
+        }
+
+        /* Tablet Portrait (576px - 767px) */
+        @media (max-width: 767px) and (min-width: 576px) {
+            .container {
+                padding: 0 20px;
+            }
+            
+            .hero-section {
+                padding: 60px 0 50px;
+                min-height: auto;
+            }
+            
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 35px;
+                text-align: center;
+                margin-top: 20px;
+            }
+            
+            .hero-right {
+                order: -1;
+                justify-content: center;
+                padding-top: 0;
+            }
+            
+            .hero-image-container {
+                max-width: 320px;
+            }
+            
+            .hero-title {
+                font-size: 2.2rem;
+                margin-bottom: 20px;
+            }
+            
+            .hero-description {
+                font-size: 1rem;
+                margin-bottom: 30px;
+            }
+            
+            .tag {
+                font-size: 0.8rem;
+                padding: 7px 14px;
+            }
+            
+            .cta-buttons {
+                flex-direction: row;
+                gap: 12px;
+                margin-bottom: 35px;
+            }
+            
+            .btn-primary, .btn-secondary {
+                padding: 13px 18px;
+                font-size: 0.9rem;
+                border-radius: 9px;
+                flex: 1;
+            }
+            
+            .cta-buttons-bottom {
+                flex-direction: row;
+                gap: 12px;
+            }
+            
+            .stats {
+                gap: 20px;
+                justify-content: space-between;
+            }
+            
+            .stat {
+                min-width: 90px;
+            }
+            
+            .stat-number {
+                font-size: 2rem;
+                margin-bottom: 6px;
+            }
+            
+            .stat-label {
+                font-size: 0.8rem;
+            }
+            
+            .section {
+                padding: 60px 0;
+            }
+            
+            .section-title {
+                font-size: 1.9rem;
+            }
+            
+            .startup-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+            
+            .services-grid,
+            .methodology-grid,
+            .testimonials {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .results-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 25px;
+            }
+            
+            .trust-stats {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+            
+            .webinar-features {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .webinar-title {
+                font-size: 1.7rem;
+            }
+            
+            .methodology-features {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Mobile Landscape (480px - 575px) */
+        @media (max-width: 575px) and (min-width: 480px) {
+            .container {
+                padding: 0 18px;
+            }
+            
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .hero-image-container {
+                max-width: 280px;
+            }
+            
+            .cta-buttons {
+                gap: 10px;
+            }
+            
+            .btn-primary, .btn-secondary {
+                padding: 12px 16px;
+                font-size: 0.87rem;
+            }
+            
+            .stats {
+                gap: 15px;
+            }
+            
+            .stat-number {
+                font-size: 1.8rem;
+            }
+            
+            .startup-grid,
+            .results-grid,
+            .trust-stats {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+            
+            .faq-question {
+                font-size: 0.95rem;
+                padding: 18px 20px;
+            }
+            
+            .faq-answer {
+                padding: 0 20px 18px;
+            }
+            
+            .cta-card {
+                padding: 40px 25px;
+            }
+            
+            .cta-card h2 {
+                font-size: 1.7rem;
+            }
+        }
+
+        /* Mobile Portrait (320px - 479px) */
+        @media (max-width: 479px) {
+            .container {
+                padding: 0 15px;
+            }
+            
+            .hero-section {
+                padding: 50px 0 40px;
+            }
+            
+            .hero-title {
+                font-size: 1.8rem;
+                line-height: 1.2;
+            }
+            
+            .hero-description {
+                font-size: 0.95rem;
+                margin-bottom: 25px;
+            }
+            
+            .tag {
+                font-size: 0.75rem;
+                padding: 6px 12px;
+            }
+            
+            .hero-image-container {
+                max-width: 250px;
+            }
+            
+            .cta-buttons {
+                gap: 8px;
+                margin-bottom: 30px;
+            }
+            
+            .btn-primary, .btn-secondary {
+                padding: 11px 14px;
+                font-size: 0.82rem;
+                border-radius: 8px;
+            }
+            
+            .cta-buttons-bottom {
+                gap: 8px;
+            }
+            
+            .stats {
+                gap: 12px;
+                flex-wrap: wrap;
+                justify-content: space-between;
+            }
+            
+            .stat {
+                min-width: 80px;
+                flex: 0 0 calc(33.333% - 8px);
+            }
+            
+            .stat-number {
+                font-size: 1.6rem;
+                margin-bottom: 4px;
+            }
+            
+            .stat-label {
+                font-size: 0.75rem;
+                line-height: 1.2;
+            }
+            
+            .section {
+                padding: 50px 0;
+            }
+            
+            .section-title {
+                font-size: 1.7rem;
+                line-height: 1.3;
+            }
+            
+            .section-description {
+                font-size: 0.95rem;
+            }
+            
+            .service-card,
+            .methodology-card,
+            .testimonial {
+                padding: 25px 20px;
+            }
+            
+            .startup-card {
+                padding: 20px 15px;
+            }
+            
+            .startup-icon {
+                width: 45px;
+                height: 45px;
+                font-size: 1.2rem;
+                margin-bottom: 15px;
+            }
+            
+            .webinar-title {
+                font-size: 1.5rem;
+                line-height: 1.3;
+            }
+            
+            .webinar-subtitle {
+                font-size: 0.95rem;
+            }
+            
+            .webinar-feature {
+                padding: 20px;
+            }
+            
+            .faq-question {
+                font-size: 0.9rem;
+                padding: 16px 18px;
+                line-height: 1.4;
+            }
+            
+            .faq-answer {
+                padding: 0 18px 16px;
+                font-size: 0.9rem;
+            }
+            
+            .cta-card {
+                padding: 35px 20px;
+                border-radius: 20px;
+            }
+            
+            .cta-card h2 {
+                font-size: 1.5rem;
+                line-height: 1.3;
+            }
+            
+            .cta-card p {
+                font-size: 0.95rem;
+                margin-bottom: 30px;
+            }
+            
+            .result-number {
+                font-size: 2rem;
+            }
+            
+            .result-label {
+                font-size: 0.9rem;
+            }
+            
+            .trust-stat-number {
+                font-size: 2rem;
+            }
+            
+            .testimonial-text {
+                font-size: 0.95rem;
+            }
+        }
+
+        /* Extra Small Mobile (280px - 319px) */
+        @media (max-width: 319px) {
+            .container {
+                padding: 0 12px;
+            }
+            
+            .hero-title {
+                font-size: 1.6rem;
+            }
+            
+            .hero-image-container {
+                max-width: 220px;
+            }
+            
+            .btn-primary, .btn-secondary {
+                padding: 10px 12px;
+                font-size: 0.8rem;
+            }
+            
+            .cta-buttons {
+                gap: 6px;
+            }
+            
+            .cta-buttons-bottom {
+                gap: 6px;
+            }
+            
+            .stats {
+                gap: 8px;
+            }
+            
+            .stat {
+                min-width: 70px;
+            }
+            
+            .stat-number {
+                font-size: 1.4rem;
+            }
+            
+            .stat-label {
+                font-size: 0.7rem;
+            }
+            
+            .section-title {
+                font-size: 1.5rem;
+            }
+            
+            .startup-card,
+            .service-card,
+            .methodology-card,
+            .testimonial,
+            .webinar-feature {
+                padding: 18px 15px;
+            }
+            
+            .faq-question {
+                padding: 14px 16px;
+                font-size: 0.85rem;
+            }
+            
+            .faq-answer {
+                padding: 0 16px 14px;
+                font-size: 0.85rem;
+            }
+            
+            .cta-card {
+                padding: 30px 18px;
+            }
+            
+            .cta-card h2 {
+                font-size: 1.4rem;
+            }
+        }
+
+        /* High DPI / Retina Displays */
+        @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+            .hero-image {
+                image-rendering: -webkit-optimize-contrast;
+                image-rendering: crisp-edges;
+            }
+        }
+
+        /* Landscape Orientation Adjustments */
+        @media (orientation: landscape) and (max-height: 600px) {
+            .hero-section {
+                min-height: auto;
+                padding: 40px 0 30px;
+            }
+            
+            .hero-content {
+                margin-top: 20px;
+            }
+            
+            .section {
+                padding: 40px 0;
+            }
+        }
+
+        /* Dark Mode Support (if system prefers dark) */
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #0a0e1a;
+            }
+        }
+
+        /* Reduced Motion Support */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+            
+            .hero-image-container {
+                animation: none;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            .hero-section::before,
+            .cta-card::before {
+                display: none;
+            }
+            
+            .btn-primary,
+            .btn-secondary {
+                border: 2px solid #3b82f6;
+                background: transparent;
+                color: #3b82f6;
+            }
+            
+            .video-container {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <span class="tag">CFO EXTERNO PARA STARTUPS</span>
+                    <h1 class="hero-title">Impulsa tu startup con claridad y control financiero</h1>
+                    <p class="hero-description">En Nexen Capital, en alianza con Delvy, ofrecemos un servicio de CFO Externo diseñado para startups que necesitan control financiero, preparación para rondas de inversión y una estrategia de crecimiento clara, sin asumir el coste fijo de un CFO interno.</p>
+                    
+                    <div class="cta-buttons">
+                        <a href="https://cal.com/enric-ayala-19hdn4/30min" target="_blank" class="btn-primary">Agendar Consulta Gratuita</a>
+                        <a href="https://ta66l.share.hsforms.com/2KldlldEpRlG4aIWlb__MHA" target="_blank" class="btn-secondary">Obtener Plantilla Plan Financiero</a>
+                    </div>
+
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number counter" data-target="15" data-suffix="+">0+</span>
+                            <span class="stat-label">Startups Asesoradas</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number counter" data-target="50" data-prefix="€" data-suffix="M+">€0M+</span>
+                            <span class="stat-label">Capital Levantado</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number counter" data-target="90" data-suffix="%">0%</span>
+                            <span class="stat-label">Éxito en Rondas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-right">
+                    <div class="hero-image-container">
+                        <!-- CAMBIA ESTA URL POR TU IMAGEN PERSONALIZADA -->
+                        <img src="https://nexencapital.com/wp-content/uploads/2025/08/Captura-de-pantalla-2025-08-21-101732" 
+                             alt="CFO Profesional - Experto en Startups" 
+                             class="hero-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Confianza Empresarial</span>
+                <p class="section-description">Gracias a la alianza entre Nexen Capital y Delvy, hemos acompañado a decenas de startups desde la fase pre-seed hasta Serie B como su Director Financiero Externo.</p>
+            </div>
+
+            <div class="startup-grid">
+                <div class="startup-card">
+                    <div class="startup-icon">T</div>
+                    <h3>TechFlow</h3>
+                    <div class="startup-sector">(SaaS B2B)</div>
+                </div>
+                <div class="startup-card">
+                    <div class="startup-icon">D</div>
+                    <h3>DataInnovate</h3>
+                    <div class="startup-sector">(AI/ML)</div>
+                </div>
+                <div class="startup-card">
+                    <div class="startup-icon">F</div>
+                    <h3>FinFlow</h3>
+                    <div class="startup-sector">(FinTech)</div>
+                </div>
+                <div class="startup-card">
+                    <div class="startup-icon">G</div>
+                    <h3>GreenTech</h3>
+                    <div class="startup-sector">(CleanTech)</div>
+                </div>
+                <div class="startup-card">
+                    <div class="startup-icon">H</div>
+                    <h3>HealthAI</h3>
+                    <div class="startup-sector">(HealthTech)</div>
+                </div>
+                <div class="startup-card">
+                    <div class="startup-icon">E</div>
+                    <h3>EduSpace</h3>
+                    <div class="startup-sector">(EdTech)</div>
+                </div>
+                <div class="startup-card">
+                    <div class="startup-icon">R</div>
+                    <h3>RetailPro</h3>
+                    <div class="startup-sector">(E-commerce)</div>
+                </div>
+                <div class="startup-card">
+                    <div class="startup-icon">C</div>
+                    <h3>CyberShield</h3>
+                    <div class="startup-sector">(Cybersecurity)</div>
+                </div>
+            </div>
+
+            <div class="trust-stats">
+                <div class="trust-stat">
+                    <span class="trust-stat-number counter" data-target="50" data-suffix="+">0+</span>
+                    <div class="trust-stat-label">Startups asesoradas</div>
+                    <div class="trust-stat-desc">desde 2020</div>
+                </div>
+                <div class="trust-stat">
+                    <span class="trust-stat-number counter" data-target="8">0</span>
+                    <div class="trust-stat-label">Sectores diferentes</div>
+                    <div class="trust-stat-desc">experiencia diversa</div>
+                </div>
+                <div class="trust-stat">
+                    <span class="trust-stat-number counter" data-target="95" data-suffix="%">0%</span>
+                    <div class="trust-stat-label">Tasa de éxito</div>
+                    <div class="trust-stat-desc">en fundraising</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">SERVICIOS CFO EXTERNO</span>
+                <h2 class="section-title">Expertise financiero <span class="integral-highlight">integral</span> para tu startup</h2>
+                <p class="section-description">Con el servicio de CFO Externo Nexen Capital x Delvy, profesionalizas tus finanzas y preparas tu empresa para atraer capital con seguridad.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Modelado Financiero</h3>
+                    <p>Proyecciones precisas y escenarios de crecimiento para tu startup:</p>
+                    <ul class="service-features">
+                        <li>Financial forecasting 3–5 años</li>
+                        <li>Análisis de sensibilidad</li>
+                        <li>Métricas clave de SaaS/Tech</li>
+                        <li>Valoración pre-money</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💰</div>
+                    <h3>Fundraising Strategy</h3>
+                    <p>Preparación completa para rondas de inversión exitosas:</p>
+                    <ul class="service-features">
+                        <li>Pitch deck financiero</li>
+                        <li>Due diligence preparation</li>
+                        <li>Negociación de términos</li>
+                        <li>Investor relations</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💧</div>
+                    <h3>Cash Flow Management</h3>
+                    <p>Optimización del flujo de caja para maximizar runway:</p>
+                    <ul class="service-features">
+                        <li>Cash flow forecasting</li>
+                        <li>Working capital optimization</li>
+                        <li>Burn rate analysis</li>
+                        <li>Scenario planning</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Financial Operations</h3>
+                    <p>Procesos financieros escalables y eficientes:</p>
+                    <ul class="service-features">
+                        <li>Accounting setup</li>
+                        <li>Financial reporting</li>
+                        <li>Compliance & audit prep</li>
+                        <li>Tax optimization</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Strategic Planning</h3>
+                    <p>Planificación estratégica con visión de Director Financiero:</p>
+                    <ul class="service-features">
+                        <li>Business model optimization</li>
+                        <li>Pricing strategy</li>
+                        <li>Unit economics</li>
+                        <li>Growth strategy</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📋</div>
+                    <h3>Board Support</h3>
+                    <p>Reporting ejecutivo y soporte en decisiones estratégicas:</p>
+                    <ul class="service-features">
+                        <li>Board presentations</li>
+                        <li>KPI dashboards</li>
+                        <li>Strategic recommendations</li>
+                        <li>Risk management</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="https://cal.com/enric-ayala-19hdn4/30min" target="_blank" class="btn-primary">Consulta Personalizada Gratuita</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">CÓMO TRABAJAMOS</span>
+                <h2 class="section-title">Metodología <span class="probada-highlight">probada</span> en 4 pasos</h2>
+                <p class="section-description">La alianza Nexen Capital + Delvy nos permite ofrecer un proceso estructurado, enfocado en resultados y adaptado a startups en crecimiento.</p>
+            </div>
+
+            <div class="methodology-grid">
+                <div class="methodology-card">
+                    <div class="methodology-number">01</div>
+                    <h3>Análisis Inicial</h3>
+                    <p>Evaluamos tu situación financiera, modelo de negocio y objetivos.</p>
+                    <ul class="methodology-features">
+                        <li>Revisión completa de la situación actual</li>
+                        <li>Análisis del modelo de negocio</li>
+                        <li>Definición de objetivos financieros</li>
+                    </ul>
+                </div>
+
+                <div class="methodology-card">
+                    <div class="methodology-number">02</div>
+                    <h3>Estrategia Personalizada</h3>
+                    <p>Creamos un roadmap financiero adaptado a tu startup.</p>
+                    <ul class="methodology-features">
+                        <li>Hoja de ruta financiera personalizada</li>
+                        <li>Marco de indicadores clave</li>
+                        <li>Evaluación de riesgos</li>
+                    </ul>
+                </div>
+
+                <div class="methodology-card">
+                    <div class="methodology-number">03</div>
+                    <h3>Implementación</h3>
+                    <p>Establecemos procesos y sistemas financieros escalables.</p>
+                    <ul class="methodology-features">
+                        <li>Optimización de procesos</li>
+                        <li>Implementación de sistemas</li>
+                        <li>Configuración de controles</li>
+                    </ul>
+                </div>
+
+                <div class="methodology-card">
+                    <div class="methodology-number">04</div>
+                    <h3>Seguimiento Continuo</h3>
+                    <p>Monitorizamos tu evolución y ajustamos la estrategia.</p>
+                    <ul class="methodology-features">
+                        <li>Seguimiento del rendimiento</li>
+                        <li>Informes mensuales</li>
+                        <li>Soporte continuo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">RESULTADOS COMPROBADOS</h2>
+                <p class="section-description">Impacto real en tu startup</p>
+            </div>
+
+            <div class="results-grid">
+                <div class="result-card">
+                    <span class="result-number counter" data-target="3" data-suffix="–6M">0–6M</span>
+                    <div class="result-label">Extensión promedio de runway</div>
+                    <div class="result-desc">Optimización de cash flow y gestión de costes.</div>
+                </div>
+                <div class="result-card">
+                    <span class="result-number counter" data-target="50" data-suffix="%+">0%+</span>
+                    <div class="result-label">Mejora en métricas operativas</div>
+                    <div class="result-desc">KPIs claros y estrategias data-driven.</div>
+                </div>
+                <div class="result-card">
+                    <span class="result-number counter" data-target="500" data-prefix="€" data-suffix="K+">€0K+</span>
+                    <div class="result-label">Ahorro frente a contratar un CFO interno</div>
+                    <div class="result-desc">Expertise senior sin los costes fijos de un Director Financiero a tiempo completo.</div>
+                </div>
+            </div>
+
+            <h3 class="testimonials-title">Lo que dicen nuestros fundadores</h3>
+
+            <div class="testimonials">
+                <div class="testimonial">
+                    <div class="testimonial-text">"Gracias al CFO Externo de Nexen Capital y Delvy, conseguimos nuestra Serie A en tiempo récord con una valoración 40% superior a nuestras expectativas iniciales."</div>
+                    <div class="testimonial-author">María González, CEO</div>
+                    <div class="testimonial-company">TechFlow (SaaS B2B)</div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-text">"El modelado financiero que desarrollaron fue clave para optimizar nuestro unit economics y demostrar escalabilidad a los inversores."</div>
+                    <div class="testimonial-author">Carlos Ruiz, Founder</div>
+                    <div class="testimonial-company">DataInnovate (AI/ML)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Webinar Section -->
+    <section class="webinar-section">
+        <div class="container">
+            <div class="webinar-container">
+                <span class="section-tag">WEBINAR EXCLUSIVO</span>
+                <h2 class="webinar-title">Webinar acerca cómo elaborar tu Plan Financiero con Toni</h2>
+                <p class="webinar-subtitle">Manager CFO en Delvy te muestra paso a paso cómo crear un plan financiero profesional para tu startup</p>
+                
+                <div class="video-container">
+                    <!-- REEMPLAZA VIDEO_ID_AQUI con el ID real del video de YouTube -->
+                    <iframe 
+                        src="https://www.youtube.com/embed/EoY2ziPhQfM" 
+                        title="Webinar Plan Financiero con Toni"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="webinar-features">
+                    <div class="webinar-feature">
+                        <div class="webinar-feature-icon">✅</div>
+                        <h3>Proyecciones Financieras</h3>
+                        <p>Aprende a crear proyecciones realistas a 3-5 años con métricas clave para inversores</p>
+                    </div>
+                    <div class="webinar-feature">
+                        <div class="webinar-feature-icon">✅</div>
+                        <h3>Modelo de Unit Economics</h3>
+                        <p>Descubre cómo calcular y optimizar tu CAC, LTV y otros KPIs fundamentales</p>
+                    </div>
+                    <div class="webinar-feature">
+                        <div class="webinar-feature-icon">✅</div>
+                        <h3>Template Descargable</h3>
+                        <p>Obtén acceso a nuestra plantilla profesional de plan financiero lista para personalizar</p>
+                    </div>
+                </div>
+
+                <div class="text-center" style="margin-top: 40px;">
+                    <a href="https://ta66l.share.hsforms.com/2KldlldEpRlG4aIWlb__MHA" target="_blank" class="btn-primary">Obtener Plantilla Plan Financiero</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Preguntas Frecuentes</span>
+                <h2 class="section-title">Estas son algunas de las dudas más comunes:</h2>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        ¿Cuál es la diferencia entre un CFO externo y un director financiero interno?
+                    </button>
+                    <div class="faq-answer">
+                        La diferencia principal está en el coste y la flexibilidad. Un director financiero interno forma parte de la plantilla y supone un gasto fijo elevado, incluso en etapas donde quizás la carga de trabajo no justifica ese salario. Con un CFO externo accedes al mismo nivel de experiencia, pero adaptado al momento de tu empresa, pagando solo por lo que necesitas. Esto permite profesionalizar las finanzas sin comprometer el presupuesto en una fase crítica de crecimiento.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        ¿Cuándo tiene sentido contratar un CFO externo?
+                    </button>
+                    <div class="faq-answer">
+                        Normalmente cuando el CEO empieza a sentir que dedica demasiado tiempo a Excel, reporting o reuniones con inversores en lugar de centrarse en producto, ventas o equipo. También es un buen momento cuando llega una ronda de inversión: los inversores esperan ver modelos financieros serios y datos claros. Contar con un CFO externo ayuda a generar credibilidad, anticiparse a las preguntas difíciles y evitar errores que pueden costar meses de negociación.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        ¿Qué incluye realmente este servicio?
+                    </button>
+                    <div class="faq-answer">
+                        La función principal es la misma que la de cualquier director financiero: dar visibilidad, control y dirección. En la práctica, eso significa preparar un modelo financiero a medio y largo plazo, tener el cash flow bajo control, elaborar informes periódicos que sirvan para tomar decisiones y, sobre todo, preparar la empresa para captar financiación. También implica acompañar al CEO en reuniones con bancos o inversores, defender los números y garantizar que la estrategia financiera se ajusta al crecimiento del negocio.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        ¿Cómo funciona el proceso de onboarding?
+                    </button>
+                    <div class="faq-answer">
+                        Al inicio se hace una revisión completa de la situación actual: contabilidad, modelo de negocio, métricas y objetivos. A partir de ahí se construye un roadmap financiero y se definen las herramientas de control necesarias (informes, dashboards, proyecciones). En pocas semanas la empresa empieza a tener más claridad y los fundadores cuentan con un plan financiero claro para avanzar.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        ¿El CFO externo tendrá el conocimiento suficiente sobre nuestro sector o empresa?
+                    </button>
+                    <div class="faq-answer">
+                        Cada sector tiene particularidades, pero los principios financieros son comunes. Lo que hacemos es adaptarnos a tu modelo de negocio y a tus métricas clave, apoyándonos en la experiencia de haber trabajado con startups de diferentes industrias. Esto nos permite identificar buenas prácticas y anticipar lo que los inversores suelen pedir en tu sector. Además, antes de empezar nos aseguramos de entender a fondo cómo funciona tu negocio, para que las decisiones financieras estén alineadas con la realidad de tu mercado.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        ¿Qué ventajas tiene contratar un director financiero externo en lugar de uno interno a tiempo completo?
+                    </button>
+                    <div class="faq-answer">
+                        Un CFO en plantilla es una figura clave, pero no siempre es necesaria en las primeras etapas. Contratarlo demasiado pronto puede generar un gasto difícil de sostener. Un director financiero externo te da acceso al mismo nivel de expertise, pero con un coste mucho menor y ajustado a tus necesidades reales. Además, al no estar vinculado en exclusiva a la empresa, aporta una mirada más objetiva y la capacidad de aplicar aprendizajes de otros proyectos. Cuando la compañía crezca lo suficiente, el paso natural será incorporar un CFO interno, y en ese momento el trabajo previo facilitará enormemente la transición.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        ¿Trabajáis con startups en fase pre-revenue?
+                    </button>
+                    <div class="faq-answer">
+                        Sí. De hecho, es una etapa en la que un CFO externo aporta mucho valor: ayuda a definir los unit economics, proyectar distintos escenarios de captación de clientes y preparar la primera ronda de capital. Tener los números bien planteados desde el inicio evita problemas más adelante y da confianza a los primeros inversores.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        ¿Podéis ayudar con la preparación de una due diligence?
+                    </button>
+                    <div class="faq-answer">
+                        Sí. Una parte esencial de nuestro trabajo es preparar a la empresa para ese momento. Organizamos la información financiera en un data room, revisamos el cap table y dejamos todo en orden para que los inversores tengan la máxima transparencia. El objetivo es que la due diligence sea un proceso ágil y sin sobresaltos, reduciendo al mínimo los riesgos de bloqueo en la ronda.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section">
+        <div class="container">
+            <div class="cta-card">
+                <h2>¿Listo para llevar tu startup al siguiente nivel?</h2>
+                <p>Agenda una consulta gratuita de 30 minutos donde analizaremos tu situación financiera y te mostraremos cómo nuestro servicio conjunto de CFO Externo puede acelerar tu crecimiento.</p>
+                
+                <div class="cta-buttons-bottom">
+                    <a href="https://cal.com/enric-ayala-19hdn4/30min" target="_blank" class="btn-primary">Agendar Consulta Gratuita</a>
+                    <a href="https://ta66l.share.hsforms.com/2KldlldEpRlG4aIWlb__MHA" target="_blank" class="btn-secondary">Obtener Plantilla Plan Financiero</a>
+                </div>
+
+                <div class="cta-features">Sin compromiso • Evaluación completa • Resultados inmediatos</div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Animación de contador para números
+        function animateCounter(element) {
+            const target = parseInt(element.getAttribute('data-target'));
+            const prefix = element.getAttribute('data-prefix') || '';
+            const suffix = element.getAttribute('data-suffix') || '';
+            const duration = 2000;
+            const start = 0;
+            const increment = target / (duration / 16);
+            let current = start;
+            
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    current = target;
+                    clearInterval(timer);
+                }
+                element.textContent = prefix + Math.floor(current) + suffix;
+            }, 16);
+        }
+
+        // Intersection Observer para activar contadores
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !entry.target.classList.contains('animated')) {
+                    entry.target.classList.add('animated');
+                    animateCounter(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        // FAQ Toggle
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            const isActive = element.classList.contains('active');
+            
+            document.querySelectorAll('.faq-question').forEach(q => {
+                q.classList.remove('active');
+                q.nextElementSibling.classList.remove('active');
+            });
+            
+            if (!isActive) {
+                element.classList.add('active');
+                answer.classList.add('active');
+            }
+        }
+
+        // Initialize on load
+        document.addEventListener('DOMContentLoaded', () => {
+            // Observe counters
+            document.querySelectorAll('.counter').forEach(counter => {
+                counterObserver.observe(counter);
+            });
+        });
+    </script>
+</body>
+</html>
