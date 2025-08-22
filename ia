@@ -1342,6 +1342,22 @@
                 display: none;
             }
         }
+
+        /* Mobile CTA stacking and tap-target improvements */
+        @media (max-width: 575px) {
+            .cta-buttons,
+            .cta-buttons-bottom {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .btn-primary,
+            .btn-secondary {
+                width: 100%;
+                white-space: normal;
+                overflow-wrap: anywhere;
+            }
+        }
     </style>
 </head>
 <body>
